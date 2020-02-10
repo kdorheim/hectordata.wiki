@@ -1,0 +1,5 @@
+The objective of hectordata is to provide a support package for `hector` that contains ini files and emissions/concentration csv files that can easily be read by `hector` but without increasing the size of the `hector` repo. The goals is to create something that will be able to be updated with MIP era and as new scenarios are released. 
+
+In order to contribute to this package please open a PR and title the branch as `initials_SOMEDESCRIPTION` of the branch, the most important part being that the branch must be marked such that it clearly can be traced back to the developer. 
+
+We will follow this [general style guide](http://adv-r.had.co.nz/Style.html) but the most important part being **clear documentation** and **code reviews** before a branch can be merged into master the code must pass unit tests, package checks, and code review. 
